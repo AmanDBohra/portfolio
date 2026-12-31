@@ -1480,7 +1480,7 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "What certifications does Aman Bohra hold?",
-    a: "14 professional certifications: eight Databricks (Machine Learning Professional, Machine Learning Engineer Associate, Data Engineer Professional, Associate Developer for Apache Spark, Data Analyst, Generative AI Engineer, Data Engineer Associate, and Context Engineer Associate), Microsoft Power BI Data Analyst Associate (PL-300), four Qlik (Qlik Sense Business Analyst and Data Architect, QlikView 12 Business Analyst and Data Architect), and HackerRank SQL (Advanced).",
+    a: "13 professional certifications: eight Databricks (Machine Learning Professional, Machine Learning Engineer Associate, Data Engineer Professional, Associate Developer for Apache Spark, Data Analyst, Generative AI Engineer, Data Engineer Associate, and Context Engineer Associate), Microsoft Power BI Data Analyst Associate (PL-300), four Qlik (Qlik Sense Business Analyst and Data Architect, QlikView 12 Business Analyst and Data Architect). He also holds HackerRank SQL (Advanced).",
   },
   {
     q: "What measurable results has Aman Bohra delivered?",

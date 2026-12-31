@@ -140,7 +140,7 @@ TECH_BLURB = {
  "qlikview":"Aman Bohra has deep QlikView experience from enterprise BI delivery — including a connector-less SAP-to-BI integration and re-engineering a 36-hour report to under two hours. He is QlikView 12 Business Analyst and Data Architect certified.",
  "qlik-nprinting":"Aman Bohra uses Qlik NPrinting for governed, scheduled report distribution across international insurance operations.",
  "power-bi":"Aman Bohra builds Power BI dashboards and KPI reporting across insurance and retail engagements, and is a Microsoft Power BI Data Analyst Associate (PL-300).",
- "databricks":"Aman Bohra uses Databricks for data engineering and advanced-analytics workloads. He holds six Databricks certifications: Data Engineer Professional, Associate Developer for Apache Spark, Data Analyst Associate, Generative AI Engineer Associate, Data Engineer Associate, and Context Engineer Associate.",
+ "databricks":"Aman Bohra uses Databricks for data engineering and advanced-analytics workloads. He holds eight Databricks certifications: Machine Learning Professional, Machine Learning Engineer Associate, Data Engineer Professional, Associate Developer for Apache Spark, Data Analyst Associate, Generative AI Engineer Associate, Data Engineer Associate, and Context Engineer Associate.",
  "apache-spark":"Aman Bohra works with Apache Spark (PySpark) for large-scale data engineering and transformation on Databricks, and is a Databricks Certified Associate Developer for Apache Spark.",
  "sql":"SQL is core to Aman Bohra's work — data modeling, transformation, and the analytical queries that power his dashboards.",
  "python":"Aman Bohra uses Python for advanced analytics and data science — market-basket analysis, forecasting, anomaly detection, and a Retrieval-Augmented-Generation proof of concept.",
@@ -290,16 +290,9 @@ EXPERIENCE = [
   ["Built an assistive smart-stick for visually impaired users (+30% obstacle detection)."], []),
 ]
 
-SERVICES = [
- ("BI Dashboard Development","Executive-ready dashboards in Qlik Sense, QlikView, NPrinting, and Power BI that turn data into decisions.",["qlik-sense","power-bi","qlik-nprinting"]),
- ("ETL & Data Pipelines","Reusable, high-accuracy ETL/ELT pipelines and process automation across enterprise systems.",["etl-elt","sql","databricks"]),
- ("Data Warehousing","Dimensional models and warehouse design optimized for performance and reporting.",["data-warehousing","sql"]),
- ("KPI & Analytics Consulting","KPI discovery, requirement analysis, and analytics strategy aligned to business goals.",[]),
- ("Data Science & Advanced Analytics","Predictive analytics, forecasting, and ML translated into business-facing decisions.",["python","databricks"]),
- ("Data Governance & Quality","Quality controls, anomaly detection, and maker/checker processes for trusted data.",[]),
-]
-
 CERTS = [
+ ("Databricks Certified Machine Learning Professional","Databricks","https://credentials.databricks.com/9bd0a8e5-659b-48e8-bb45-22e153dfcba7"),
+ ("Databricks Certified Machine Learning Engineer Associate","Databricks","https://credentials.databricks.com/abc9145a-9b33-40ff-9468-8ed2e9001e01"),
  ("Databricks Certified Data Engineer Professional","Databricks","https://credentials.databricks.com/ac4a5f55-e6a4-485b-824f-88ec50583dce"),
  ("Databricks Certified Associate Developer for Apache Spark","Databricks","https://credentials.databricks.com/494a4a7c-7bc0-4fb0-bed8-d89efdc95c01"),
  ("Databricks Certified Data Analyst Associate","Databricks","https://credentials.databricks.com/33106153-5b7d-45fe-9f75-8083d6e7c67c"),
@@ -471,7 +464,7 @@ page(f"{BASE}/contact.html","Contact Aman Bohra",
  "Contact Aman Bohra — Senior Analytics & BI professional. Email bohraaman@gmail.com, or connect on LinkedIn and GitHub.",
  [("Home",BASE+"/"),("Contact","")],
  f"""<p class="eyebrow">Contact</p><h1>Contact Aman Bohra</h1>
-<p class="lead">Open to Analytics Lead, BI Manager, Analytics Delivery Lead and Data &amp; Analytics Manager roles across industries, plus consulting and mentoring or teaching engagements for learners of any age and any starting point with technology.</p>
+<p class="lead">Open to Analytics Lead, BI Manager, Analytics Delivery Lead and Data &amp; Analytics Manager roles across industries, plus volunteer mentoring or teaching engagements for learners of any age and any starting point with technology.</p>
 <ul class="clean">
 <li>Email: <a href="mailto:bohraaman@gmail.com">bohraaman@gmail.com</a></li>
 <li>LinkedIn: <a href="https://www.linkedin.com/in/aman-bohra">linkedin.com/in/aman-bohra</a></li>
