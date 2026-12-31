@@ -150,7 +150,7 @@ TECH_BLURB = {
 
 PROJECTS = [
  dict(slug="leading-international-analytics-module", title="Leading the International Analytics Module",
-   cat="Insurance · Delivery Leadership", role="International Module Lead", org="LTIMindtree",
+   cat="Insurance · Delivery Leadership", role="International Module Lead", org="LTM",
    problem="A large international insurance programme needed a single accountable lead to turn shifting business requirements into reliable, on-time analytics delivery.",
    approach=["Own the International module end to end — requirements through deployment and support.",
      "Set delivery priorities and manage dependencies, timelines, and risk against business goals.",
@@ -169,7 +169,7 @@ PROJECTS = [
    result=["Delivery efficiency up 25%","Data accessibility up 30%","Multiple client appreciations for delivery quality"],
    demo="", repo=""),
  dict(slug="governance-data-quality-rollout", title="Governance & Data-Quality Rollout",
-   cat="Governance · Data Quality", role="Analytics & BI Lead", org="LTIMindtree / Icon",
+   cat="Governance · Data Quality", role="Analytics & BI Lead", org="LTM / Icon",
    problem="Reporting was trusted by habit, not by evidence — leaving gaps that surfaced as audit findings and rework.",
    approach=["Introduced maker/checker governance and data-quality controls across reporting pipelines.",
      "Embedded validation into the delivery flow rather than bolting it on before audits."],
@@ -185,7 +185,7 @@ PROJECTS = [
    result=["Explained AI & data concepts in layman terms","Recognized as Volunteer of the Month"],
    demo="", repo=""),
  dict(slug="international-insurance-analytics", title="International Insurance Analytics",
-   cat="Insurance · Business Intelligence", role="International Module Lead", org="LTIMindtree",
+   cat="Insurance · Business Intelligence", role="International Module Lead", org="LTM",
    problem="Complex international P&C insurance operations needed unified, decision-ready analytics and reporting.",
    approach=["Own analytics & BI delivery end to end — requirements through deployment and support.",
      "Translate insurance and international business requirements into reporting and dashboards.",
@@ -195,7 +195,7 @@ PROJECTS = [
    result=["Improved reporting accuracy by 25%","Improved process efficiency by 30%","Reduced audit findings by 15%"],
    demo="", repo=""),
  dict(slug="distributor-performance-kpis", title="Distributor Performance Management KPIs",
-   cat="Insurance · KPI Reporting", role="International Module Lead", org="LTIMindtree",
+   cat="Insurance · KPI Reporting", role="International Module Lead", org="LTM",
    problem="Leadership lacked accurate, timely visibility into distributor performance across international markets.",
    approach=["Built KPI reporting for Written & Earned Premium and distributor performance.",
      "Implemented data-quality controls and governance-aligned insights.","Automated reporting processes."],
@@ -271,7 +271,7 @@ PROJECTS = [
 ]
 
 EXPERIENCE = [
- ("Senior Analytics & BI Consultant · International Module Lead","LTIMindtree","Jul 2022 – Present","Client: major US P&C insurer · India",
+ ("Senior Analytics & BI Consultant · International Module Lead","LTM","Jul 2022 – Present","Client: major US P&C insurer · India",
   ["Lead the International module — analytics & BI deliverables end to end.",
    "Coordinate analysts, data engineers, BI developers, and data scientists.",
    "Delivered Distributor Performance KPIs (+25% accuracy); automation (+30% efficiency); −15% audit findings."],
@@ -320,7 +320,7 @@ DEV_TOPICS = {
  "Data, SQL & Cloud": "SQL for Data Science (UC Davis), HackerRank SQL (Basic, Intermediate, Advanced), Introduction to Big Data (UC San Diego), Developing AI Applications on Azure (LearnQuest), Tableau, Information Visualization (NYU).",
  "Business, Strategy & Consulting": "Management Consulting (Emory), Digital Transformation & Future-Ready Company (London Business School), Startup Entrepreneurship (Technion), Doing Business in China (CUHK), Behavioral Finance (Duke), Blockchain (INSEAD), Quantum Computing (Fractal).",
  "Leadership, Communication & Design": "Leadership & Emotional Intelligence (ISB), Communication Strategies for a Virtual Age (Toronto), Social Psychology (Wesleyan), Introduction to Psychology (Yale), Graphic Design & UI Design (CalArts).",
- "Hackathons & recognition": "Microsoft Hack2Future Hackathon (2026); Star Performer & Data Steward Leader (LTIMindtree); AI Mentor — eVidyaloka × Microsoft BRAIN; BRAINIAC 2025 National AI Competition mentor (runner-up).",
+ "Hackathons & recognition": "Microsoft Hack2Future Hackathon (2026); Star Performer & Data Steward Leader (LTM); AI Mentor — eVidyaloka × Microsoft BRAIN; BRAINIAC 2025 National AI Competition mentor (runner-up).",
 }
 
 def tech_links(slugs):
@@ -400,15 +400,15 @@ URLS.append((f"{BASE}/technologies/","0.7"))
 
 # ---- About ----
 about_body = f"""<p class="eyebrow">About</p><h1>About Aman Bohra</h1>
-<p class="lead">Aman Bohra is a Senior Analytics &amp; Business Intelligence professional with 9+ years of experience, currently International Module Lead on a major US P&amp;C insurance engagement at LTIMindtree.</p>
+<p class="lead">Aman Bohra is a Senior Analytics &amp; Business Intelligence professional with 9+ years of experience, currently International Module Lead on a major US P&amp;C insurance engagement at LTM.</p>
 <p>Aman Bohra delivers enterprise analytics across insurance, banking, retail, automotive and pharmaceutical industries — owning the full lifecycle from business requirements through data engineering coordination, BI development, data-science translation, governance, and production support.</p>
-<p>His focus is making analytics useful: turning scattered data and ambiguous requirements into decisions the business can act on. He holds an M.Tech in Data Science &amp; Engineering from BITS Pilani and 12 professional certifications across Databricks (six, including Data Engineer Professional and Apache Spark Developer), Microsoft, Qlik, and HackerRank.</p>
+<p>His focus is making analytics useful: turning scattered data and ambiguous requirements into decisions the business can act on. He holds an M.Tech in Data Science &amp; Engineering from BITS Pilani and 13 professional certifications (plus HackerRank SQL) across Databricks (eight, including Data Engineer Professional and Apache Spark Developer), Microsoft and Qlik.</p>
 <h2>Areas of expertise</h2>
 <ul class="chips"><li>Business Intelligence</li><li>Analytics Delivery Leadership</li><li>Data Visualization</li><li>Cross-Industry Analytics</li><li>Insurance Analytics</li><li>Mentoring &amp; Teaching</li><li>Data Engineering &amp; ETL/ELT</li><li>Data Science translation</li><li>Data Governance</li></ul>
 <h2>Explore</h2><p><a href="{BASE}/experience.html">Experience</a> · <a href="{BASE}/skills.html">Skills</a> · <a href="{BASE}/projects/">Projects</a> · <a href="{BASE}/technologies/">Technologies</a> · <a href="{BASE}/certifications.html">Certifications</a> · <a href="{BASE}/contact.html">Contact</a></p>
 <p><a class="backapp" href="{BASE}/">← Interactive portfolio</a></p>"""
 page(f"{BASE}/about.html","About Aman Bohra — Senior Analytics & BI Professional",
- "Aman Bohra is a Senior Analytics & Business Intelligence professional with 9+ years, currently International Module Lead on a major US P&C insurance engagement at LTIMindtree.",
+ "Aman Bohra is a Senior Analytics & Business Intelligence professional with 9+ years, currently International Module Lead on a major US P&C insurance engagement at LTM.",
  [("Home",BASE+"/"),("About","")], about_body,
  {"@type":"AboutPage","mainEntity":{"@id":PERSON_ID}})
 URLS.append((f"{BASE}/about.html","0.9"))
@@ -420,7 +420,7 @@ for title,org,dates,loc,points,techs in EXPERIENCE:
     exp_html += '<ul class="clean">'+"".join(f"<li>{esc(pt)}</li>" for pt in points)+"</ul>"
     if techs: exp_html += tech_links(techs)
 page(f"{BASE}/experience.html","Experience — Aman Bohra",
- "Aman Bohra's work experience: LTIMindtree (International Module Lead), Fractal Analytics, Icon Business Solutions, and Autonetics — with technologies and measurable results.",
+ "Aman Bohra's work experience: LTM (International Module Lead), Fractal Analytics, Icon Business Solutions, and Autonetics — with technologies and measurable results.",
  [("Home",BASE+"/"),("Experience","")],
  f'<p class="eyebrow">Career</p><h1>Experience — Aman Bohra</h1>{exp_html}')
 URLS.append((f"{BASE}/experience.html","0.8"))
@@ -444,15 +444,6 @@ page(f"{BASE}/skills.html","Skills — Aman Bohra",
  f'<p class="eyebrow">Expertise</p><h1>Skills &amp; evidence — Aman Bohra</h1><p class="lead">Each skill links to the technologies and projects that demonstrate it.</p>{skills_html}')
 URLS.append((f"{BASE}/skills.html","0.8"))
 
-# ---- Services ----
-svc_html=""
-for name,desc,techs in SERVICES:
-    svc_html+=f"<h2>{esc(name)}</h2><p>{esc(desc)}</p>"+(tech_links(techs) if techs else "")
-page(f"{BASE}/services.html","Services — Aman Bohra",
- "Services by Aman Bohra: BI dashboard development, ETL & data pipelines, data warehousing, KPI & analytics consulting, data science, and data governance.",
- [("Home",BASE+"/"),("Services","")],
- f'<p class="eyebrow">Services</p><h1>How Aman Bohra can help</h1>{svc_html}<p><a href="{BASE}/contact.html">Contact →</a></p>')
-URLS.append((f"{BASE}/services.html","0.7"))
 
 # ---- Certifications ----
 def cert_li(name, issuer, url):
@@ -468,10 +459,10 @@ cert_ld = {"@type":"ItemList","name":"Certifications of Aman Bohra",
               "recognizedBy":{"@type":"Organization","name":iss}, **({"url":u} if u else {})}}
      for i,(n,iss,u) in enumerate(CERTS)]}
 page(f"{BASE}/certifications.html","Certifications — Aman Bohra",
- "Aman Bohra holds 12 professional certifications across Databricks (6, incl. Data Engineer Professional and Apache Spark Developer), Microsoft (PL-300), Qlik (4), and HackerRank SQL — each with a verifiable credential link.",
+ "Aman Bohra holds 13 professional certifications (plus HackerRank SQL) across Databricks (8, incl. Data Engineer Professional and Apache Spark Developer), Microsoft (PL-300), Qlik (4), and HackerRank SQL — each with a verifiable credential link.",
  [("Home",BASE+"/"),("Certifications","")],
  f'<p class="eyebrow">Credentials</p><h1>Certifications — Aman Bohra (12)</h1>'
- f'<p class="lead">Verifiable professional certifications across Databricks, Microsoft, Qlik, and HackerRank.</p>{cert_html}'
+ f'<p class="lead">Verifiable professional certifications across Databricks, Microsoft and Qlik.</p>{cert_html}'
  f'<h2>Additional professional development</h2>{dev_html}', cert_ld)
 URLS.append((f"{BASE}/certifications.html","0.6"))
 

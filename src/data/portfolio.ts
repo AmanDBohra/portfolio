@@ -69,13 +69,6 @@ export interface CertItem {
   credentialUrl?: string;
 }
 
-export interface Service {
-  title: string;
-  description: string;
-  icon: string; // lucide-react icon name
-  /** Indicative pricing shown on the "How I can help" section (not a binding quote). */
-  rate?: string;
-}
 
 export interface Testimonial {
   quote: string;
@@ -109,7 +102,7 @@ export const site = {
   heroSupport2:
     "I've cut reporting times by 94%, improved data accuracy by 35%, and reduced audit findings by 15%.",
   intro:
-    "Analytics and BI professional with 9+ years delivering data-driven solutions across the full analytics lifecycle — from business requirements through data, visualization, and decision support. Analytics is the core craft; insurance is simply where I've proven it deepest, currently leading the International module of an engagement with a major US Property & Casualty (P&C) insurer at LTIMindtree. Open to applying the same approach in new domains, and to collaborations beyond full-time roles — consulting, and mentoring/teaching for learners of any age and any starting point with technology, from complete beginners to fellow practitioners.",
+    "Analytics and BI professional with 9+ years delivering data-driven solutions across the full analytics lifecycle — from business requirements through data, visualization, and decision support. Analytics is the core craft; insurance is simply where I've proven it deepest, currently leading the International module of an engagement with a major US Property & Casualty (P&C) insurer at LTM (formerly LTIMindtree). Open to applying the same approach in new domains. I also volunteer as a mentor and teacher for learners of any age and any starting point with technology, from complete beginners to fellow practitioners.",
   location: "India",
   email: "bohraaman@gmail.com",
   phone: "+91 8369370199",
@@ -179,7 +172,7 @@ export const site = {
   /** Optional booking link (Calendly/Cal.com). Leave "" to hide the button. */
   calendlyUrl: "",
   /** Short "open to" line shown on the availability banner. */
-  openTo: "Open to Analytics Lead · BI Manager · Analytics Delivery Lead · Data & Analytics roles — and to consulting and mentoring/teaching for all ages and all comfort levels with technology, from first-timers to experienced practitioners.",
+  openTo: "Open to Analytics Lead · BI Manager · Analytics Delivery Lead · Data & Analytics roles roles. I also volunteer as a mentor for learners of all ages, from first-timers to experienced practitioners.",
 };
 
 /** Executive snapshot shown directly under the hero. */
@@ -206,7 +199,7 @@ export const impact: { value: string; label: string }[] = [
 export const honors: { title: string; org: string; date: string; note: string }[] = [
   {
     title: "Star Performer — International Portfolio",
-    org: "LTIMindtree",
+    org: "LTM",
     date: "Jan 2025",
     note: "Recognized as Star Performer while serving as Data Steward Leader for the international team, with client praise for dedication and analytical skill.",
   },
@@ -218,7 +211,7 @@ export const honors: { title: string; org: string; date: string; note: string }[
   },
   {
     title: "Mentor — BRAINIAC 2025 National AI Competition",
-    org: "eVidyaloka × LTIMindtree",
+    org: "eVidyaloka × LTM",
     date: "2025",
     note: "Mentored a student team's AI-powered 'Save Water' project to national runner-up, earning a ₹25,000 grant to build a working prototype.",
   },
@@ -408,7 +401,7 @@ export const industries: Industry[] = [
 export const engagement = {
   title: "Enterprise Analytics Leadership",
   client: "Major US Insurance Enterprise",
-  role: "International Module Lead · LTIMindtree",
+  role: "International Module Lead · LTM",
   points: [
     "Own analytics & BI deliverables for the International module end to end — requirements through deployment and support.",
     "Translate complex insurance and international business requirements into analytical and reporting solutions.",
@@ -431,7 +424,7 @@ export const socials: SocialLink[] = [
 export const about = {
   paragraphs: [
     "I'm Aman Bohra — a Senior Analytics & Business Intelligence professional with 9+ years of experience delivering data-driven solutions, business analytics, reporting, and visualization across the complete analytics lifecycle: from business problem and requirements through data, analysis, BI/visualization, insights, and decision support.",
-    "I've evolved from hands-on BI and dashboard development into analytics leadership — owning BI delivery, project/module management, stakeholder management, and Data Science / Advanced Analytics initiatives. Today I lead the International module of an engagement with a major US Property & Casualty (P&C) insurer at LTIMindtree, translating complex insurance and international business requirements into analytical and reporting solutions.",
+    "I've evolved from hands-on BI and dashboard development into analytics leadership — owning BI delivery, project/module management, stakeholder management, and Data Science / Advanced Analytics initiatives. Today I lead the International module of an engagement with a major US Property & Casualty (P&C) insurer at LTM, translating complex insurance and international business requirements into analytical and reporting solutions.",
     "I partner closely with business stakeholders, data engineers, analysts, and data science teams to convert business challenges into measurable, decision-ready insights. Outside of client delivery I mentor junior analysts, volunteer as an AI mentor supporting rural education, and contribute to innovation workshops and hackathons.",
   ],
   signature:
@@ -522,7 +515,7 @@ export const skillCategories: SkillCategory[] = [
 export const projects: Project[] = [
   {
     name: "International Insurance Analytics",
-    context: "LTIMindtree · US Insurance Major (P&C)",
+    context: "LTM · US Insurance Major (P&C)",
     description:
       "Lead analytics and BI delivery for the International module of a major US Property & Casualty insurer — owning the reporting layer that leadership uses to monitor insurance KPIs, operational performance, and cross-region business health.",
     problem:
@@ -541,7 +534,7 @@ export const projects: Project[] = [
   },
   {
     name: "Distributor Performance Management KPIs",
-    context: "LTIMindtree · Insurance",
+    context: "LTM · Insurance",
     description:
       "Designed and built a KPI reporting suite tracking distributor performance for international operations — centered on Written & Earned Premium metrics that leadership uses to evaluate distribution-channel health.",
     problem:
@@ -767,7 +760,7 @@ export const projects: Project[] = [
   /* ---- Leadership & delivery ownership (grounded in real engagements) ---- */
   {
     name: "Leading the International Analytics Module",
-    context: "LTIMindtree · US Insurance Major (P&C) · Leadership",
+    context: "LTM · US Insurance Major (P&C) · Leadership",
     description:
       "Own the International module of a major US P&C insurance engagement end to end — setting delivery priorities, managing dependencies and risk, and coordinating a cross-functional team of analysts, data engineers, BI developers, and data scientists.",
     problem:
@@ -803,7 +796,7 @@ export const projects: Project[] = [
   },
   {
     name: "Governance & Data-Quality Rollout",
-    context: "LTIMindtree / Icon · Governance",
+    context: "LTM / Icon · Governance",
     description:
       "Introduced maker/checker governance and data-quality controls across reporting pipelines so insights leadership relied on were validated, auditable, and trustworthy by default rather than by habit.",
     problem:
@@ -967,7 +960,7 @@ for (const p of projects) {
 
 export const experience: ExperienceItem[] = [
   {
-    company: "LTIMindtree",
+    company: "LTM",
     role: "Senior Analytics & BI Consultant · International Module Lead",
     start: "Jul 2022",
     end: "Present",
@@ -1086,20 +1079,6 @@ export const achievements: string[] = [
   "Multiple client appreciations for delivery & optimization",
 ];
 
-/* -------------------------------------------------------------------------- */
-/*  SERVICES                                                                   */
-/* -------------------------------------------------------------------------- */
-
-export const services: Service[] = [
-  { title: "BI Dashboard Development", description: "Executive-ready dashboards in Qlik Sense, QlikView, NPrinting, and Power BI that turn data into decisions.", icon: "BarChart3", rate: "From $500 / dashboard (fixed scope)" },
-  { title: "Analytics & BI Delivery Management", description: "End-to-end analytics/BI project and module leadership — requirements, delivery governance, and stakeholder management.", icon: "ClipboardCheck", rate: "$70–90/hr or project-based" },
-  { title: "ETL & Data Pipelines", description: "Reusable, high-accuracy ETL pipelines and process automation across diverse data sources and enterprise systems.", icon: "Workflow", rate: "$60–90/hr or from $2,000/project" },
-  { title: "KPI & Analytics Consulting", description: "KPI discovery, requirement analysis, and analytics strategy aligned to business and insurance goals.", icon: "Lightbulb", rate: "$60–80/hr" },
-  { title: "Data Science & Advanced Analytics", description: "Predictive analytics, forecasting, and ML/AI initiatives translated into business-facing decisions.", icon: "Brain", rate: "$70–100/hr" },
-  { title: "AI & GenAI Solutions", description: "LLM-powered assistants, RAG pipelines, and generative-AI proofs of concept using Claude, OpenAI, and LangChain.", icon: "Sparkles", rate: "$80–110/hr or scoped POC" },
-  { title: "Certification Coaching & Mentoring", description: "1:1 exam prep and mentoring for Databricks, Power BI (PL-300), and Qlik certifications, drawing on my own 13 certifications.", icon: "GraduationCap", rate: "$30–50/hr" },
-  { title: "General Tech & Data Mentoring", description: "Mentoring for learners of any age and any technology background — from complete beginners taking their first steps with data/computers to working professionals leveling up. Tailored, patient, and jargon-free where needed.", icon: "Users", rate: "$25–40/hr" },
-];
 
 /* -------------------------------------------------------------------------- */
 /*  DASHBOARD GALLERY  (replace images with real dashboard screenshots)        */
@@ -1232,8 +1211,8 @@ export const philosophy = {
   principles: [
     {
       title: "Learn deliberately, not for the badge",
-      text: "I treat learning as a roadmap, not a trophy shelf. My 12 certifications, 40+ courses, and M.Tech in Data Science weren't random — each one closed a specific gap and mapped a clear progression: BI tools → SQL & data modeling → cloud data engineering → Apache Spark → Generative AI.",
-      evidence: "12 certifications · 40+ courses · M.Tech (BITS Pilani)",
+      text: "I treat learning as a roadmap, not a trophy shelf. My 13 certifications, 40+ courses, and M.Tech in Data Science weren't random — each one closed a specific gap and mapped a clear progression: BI tools → SQL & data modeling → cloud data engineering → Apache Spark → Generative AI.",
+      evidence: "13 certifications · 40+ courses · M.Tech (BITS Pilani)",
     },
     {
       title: "Understand deeply before you build",
@@ -1485,7 +1464,7 @@ export const conceptGroups: ConceptGroup[] = [
 export const faqs: { q: string; a: string }[] = [
   {
     q: "Who is Aman Bohra?",
-    a: "Aman Bohra is a Senior Analytics & Business Intelligence professional with 9+ years of experience. He currently leads the International module of a major US Property & Casualty (P&C) insurance engagement at LTIMindtree, owning analytics delivery end to end.",
+    a: "Aman Bohra is a Senior Analytics & Business Intelligence professional with 9+ years of experience. He currently leads the International module of a major US Property & Casualty (P&C) insurance engagement at LTM, owning analytics delivery end to end.",
   },
   {
     q: "What does Aman Bohra specialize in?",
@@ -1525,7 +1504,6 @@ export const navLinks = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "industries", label: "Industries" },
-  { id: "services", label: "Services" },
   { id: "projects", label: "Work" },
   { id: "learn", label: "Explained" },
   { id: "writing", label: "Writing" },

@@ -74,7 +74,7 @@ export function Contact() {
           index="05"
           eyebrow="Contact"
           title="Let's turn data into decisions"
-          description="Open to conversations about analytics leadership, BI delivery, applied AI, consulting, and mentoring/teaching learners of any age or tech background — plus data & analytics roles, in insurance and beyond."
+          description="Open to conversations about analytics leadership, BI delivery, applied AI, and volunteer mentoring/teaching learners of any age or tech background — plus data & analytics roles, in insurance and beyond."
         />
 
         <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[1fr_1.2fr]">
@@ -184,7 +184,7 @@ export function Contact() {
                   required
                   rows={5}
                   className="w-full resize-y rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 outline-none transition-colors focus:border-brand-500 focus:ring-2 focus:ring-brand-500/30 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-                  placeholder="Tell me about your project..."
+                  placeholder="Your message..."
                 />
               </div>
 

@@ -3,7 +3,7 @@ title: "From a Smart Cane to International Insurance Analytics"
 date: 2026-09-13
 tags: Career, Analytics, Data Engineering
 readingTime: 6 min
-excerpt: "My story — from an assistive-IoT intern to leading the International module of a US P&C insurance analytics engagement, and the deliberate climb through 12 certifications along the way."
+excerpt: "My story — from an assistive-IoT intern to leading the International module of a US P&C insurance analytics engagement, and the deliberate climb through 13 certifications along the way."
 ---
 
 My career didn't begin with a dashboard. It began with a **smart cane**.
@@ -37,9 +37,9 @@ I treated certifications as a roadmap, not a trophy shelf — each one changed h
 
 That progression — BI tools → cloud data engineering → Spark → GenAI → the professional engineering cert — mirrors exactly how my *work* was evolving. **Eleven professional certifications in total**, each verifiable.
 
-## Leading at scale — LTIMindtree (2022–Present)
+## Leading at scale — LTM (2022–Present)
 
-Today I'm a **Senior Analytics & BI Consultant and International Module Lead** at **LTIMindtree**, on a major **US Property & Casualty insurance** engagement. I own analytics delivery end to end — requirements, data engineering coordination, BI development, **data-science translation**, governance, and production support.
+Today I'm a **Senior Analytics & BI Consultant and International Module Lead** at **LTM**, on a major **US Property & Casualty insurance** engagement. I own analytics delivery end to end — requirements, data engineering coordination, BI development, **data-science translation**, governance, and production support.
 
 I delivered **Distributor Performance Management KPIs** (Written & Earned Premium), improving reporting accuracy by 25%; drove automation that improved process efficiency by 30%; and reduced audit findings by 15%. Much of my day is coordinating analysts, engineers, and data scientists across time zones — and making sure their output reaches the decisions it was meant to inform. I was recognized as a **Star Performer** and served as **Data Steward Leader** for the international portfolio.
 

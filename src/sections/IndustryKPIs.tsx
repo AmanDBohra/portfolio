@@ -40,11 +40,11 @@ export function IndustryKPIs() {
 
         <div className="grid gap-6 lg:grid-cols-[300px_1fr]">
           {/* Industry selector */}
-          <Reveal>
+          <Reveal className="min-w-0">
             <div
               role="tablist"
               aria-label="Industries"
-              className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0"
+              className="flex min-w-0 gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0"
             >
               {industries.map((it, i) => {
                 const Icon = ICONS[it.icon] ?? ShieldCheck;

@@ -1,14 +1,14 @@
 # Aman Bohra — Analytics & Business Intelligence Leader
 
-> Aman Bohra is an Analytics & Business Intelligence leader with 9+ years of experience across insurance, banking, retail, automotive, pharma and manufacturing, currently International Module Lead on a major US Property & Casualty (P&C) insurance analytics engagement at LTIMindtree. Analytics is his core craft and insurance is where he has proven it deepest. He specializes in Business Intelligence, analytics delivery leadership, cross-industry analytics, data engineering, and translating data science and Generative AI into business decisions. Tools: Qlik Sense, QlikView, Qlik NPrinting, Power BI, Databricks, Apache Spark, SQL, Python, ETL/ELT, data warehousing, and RAG/GenAI. He holds 12 professional certifications (6 Databricks, Microsoft PL-300, 4 Qlik, HackerRank SQL) and an M.Tech in Data Science & Engineering from BITS Pilani.
+> Aman Bohra is an Analytics & Business Intelligence leader with 9+ years of experience across insurance, banking, retail, automotive, pharma and manufacturing, currently International Module Lead on a major US Property & Casualty (P&C) insurance analytics engagement at LTM. Analytics is his core craft and insurance is where he has proven it deepest. He specializes in Business Intelligence, analytics delivery leadership, cross-industry analytics, data engineering, and translating data science and Generative AI into business decisions. Tools: Qlik Sense, QlikView, Qlik NPrinting, Power BI, Databricks, Apache Spark, SQL, Python, ETL/ELT, data warehousing, and RAG/GenAI. He holds 13 professional certifications (8 Databricks, Microsoft PL-300, 4 Qlik), HackerRank SQL (Advanced), and an M.Tech in Data Science & Engineering from BITS Pilani.
 
 ## Key pages
 - [Portfolio (home)](https://amandbohra.github.io/portfolio/): overview, experience, projects, skills, testimonials, contact.
 - [About](https://amandbohra.github.io/portfolio/about.html): background and summary.
-- [Experience](https://amandbohra.github.io/portfolio/experience.html): roles at LTIMindtree, Fractal Analytics, Icon Business Solutions.
+- [Experience](https://amandbohra.github.io/portfolio/experience.html): roles at LTM, Fractal Analytics, Icon Business Solutions.
 - [Projects](https://amandbohra.github.io/portfolio/projects/): enterprise analytics case studies (problem → approach → outcome).
 - [Skills](https://amandbohra.github.io/portfolio/skills.html) and [Technologies](https://amandbohra.github.io/portfolio/technologies/).
-- [Certifications](https://amandbohra.github.io/portfolio/certifications.html): 12 professional certifications with verification links.
+- [Certifications](https://amandbohra.github.io/portfolio/certifications.html): 13 professional certifications with verification links.
 - [Articles](https://amandbohra.github.io/portfolio/articles/): writing on analytics delivery, BI, data engineering, and "Explained Simply" guides.
 - [Contact](https://amandbohra.github.io/portfolio/contact.html).
 
@@ -29,8 +29,7 @@ Each guide includes a definition, real-world usage, plain-English explanations, 
 
 ## Open to
 - Analytics Lead, BI Manager, Analytics Delivery Lead and Data & Analytics Manager roles across industries.
-- Analytics and BI consulting.
-- Mentoring and teaching for learners of any age and any level of comfort with technology, from complete beginners to practitioners, including 1:1 certification coaching (Databricks, Power BI PL-300, Qlik).
+- Mentoring and teaching for learners of any age and any level of comfort with technology, from complete beginners to practitioners.
 
 ## Mentoring and teaching track record (verified)
 - AI Mentor, BRAIN (Build Rural AI Network), eVidyaloka x Microsoft: 37 live sessions for rural government-school students, 2025.

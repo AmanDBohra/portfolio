@@ -82,6 +82,7 @@ export interface CertMeta2 {
   tips: string[];
 }
 
+import { shuffleOptions } from "./shuffle";
 import { extraQuestions } from "./studyExtra";
 import { extraQuestions2 } from "./studyExtra2";
 import { extraQuestions3 } from "./studyExtra3";
@@ -2579,6 +2580,7 @@ for (const m of studyModules) {
     const extra = bank[m.slug];
     if (extra && extra.length) m.questions.push(...extra);
   }
+  m.questions = m.questions.map(shuffleOptions);
   const meta = studyMeta[m.slug];
   if (meta) {
     m.about = meta.about;

@@ -85,7 +85,7 @@ export function Hero() {
             className="mt-8 flex flex-wrap items-center gap-4"
           >
             <a href="#contact" className="btn-primary">
-              Let&apos;s Talk About Your Project <ArrowRight className="h-4 w-4" />
+              Get in Touch <ArrowRight className="h-4 w-4" />
             </a>
             <a href="#experience" className="btn-secondary">
               Explore My Experience

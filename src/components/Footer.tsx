@@ -52,7 +52,7 @@ export function Footer() {
                 ["Projects", "projects/"],
                 ["Technologies", "technologies/"],
                 ["Articles", "articles/"],
-                ["Services", "services.html"],
+                
                 ["Certifications", "certifications.html"],
                 ["Study Guides", "guides/"],
               ].map(([label, href]) => (
