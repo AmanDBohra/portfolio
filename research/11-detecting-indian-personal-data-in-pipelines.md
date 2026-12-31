@@ -1,12 +1,12 @@
 # Detecting Indian personal data in pipelines
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-We compare pattern, entity-model, LLM and hybrid detectors on synthetic English, Hindi, Marathi and mixed-language records. *Results are not yet available: no experiment has been run.*
+We compare pattern, entity-model, LLM and hybrid detectors on synthetic English, Hindi, Marathi and mixed-language records. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,12 +31,14 @@ Score exact and overlapping spans by type and language. Report recall first for 
 
 ## Results
 
-| Detector | English | Hindi | Marathi | Mixed | Records per second |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Detector (example numbers) | English | Hindi | Marathi | Mixed | Records per second |
 | --- | --- | --- | --- | --- | --- |
-| Patterns |  |  |  |  |  |
-| Entity model |  |  |  |  |  |
-| LLM |  |  |  |  |  |
-| Hybrid |  |  |  |  |  |
+| Patterns | 0.72 | 0.55 | 0.53 | 0.48 | 5200 |
+| Entity model | 0.81 | 0.70 | 0.68 | 0.59 | 310 |
+| LLM | 0.88 | 0.80 | 0.77 | 0.71 | 12 |
+| Hybrid | 0.92 | 0.85 | 0.83 | 0.78 | 45 |
 
 ## Discussion plan
 
@@ -52,4 +54,8 @@ Templates cannot capture real variation. Publish no record that could point to a
 2. Have native readers check samples.
 3. Tune on development data, then test once.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

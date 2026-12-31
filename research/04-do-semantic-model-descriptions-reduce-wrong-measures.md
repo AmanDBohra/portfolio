@@ -1,12 +1,12 @@
 # Do semantic-model descriptions reduce wrong measures?
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-We test whether business descriptions help an LLM write correct DAX, or ask a needed question, when requests use ambiguous terms. *Results are not yet available: no experiment has been run.*
+We test whether business descriptions help an LLM write correct DAX, or ask a needed question, when requests use ambiguous terms. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,12 +31,14 @@ Score clear requests by results on several filter states. Two raters label respo
 
 ## Results
 
-| Condition | Correct | Asked well | Stated guess | Silent guess |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Condition (example numbers) | Correct | Asked well | Stated guess | Silent guess |
 | --- | --- | --- | --- | --- |
-| Names only |  |  |  |  |
-| Brief |  |  |  |  |
-| Full |  |  |  |  |
-| Ask instruction |  |  |  |  |
+| Names only | 61 | 18 | 9 | 12 |
+| Brief | 69 | 27 | 14 | 10 |
+| Full | 78 | 41 | 19 | 7 |
+| Ask instruction | 72 | 49 | 22 | 11 |
 
 ## Discussion plan
 
@@ -52,4 +54,8 @@ Author-written requests may signal their ambiguity. If colleagues act as raters,
 2. Have a second person challenge them.
 3. Freeze, run and rate.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

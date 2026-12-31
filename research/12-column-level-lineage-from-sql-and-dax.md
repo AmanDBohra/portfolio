@@ -1,12 +1,12 @@
 # Column-level lineage from SQL and DAX
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-We compare parser, LLM and hybrid extraction of column-level dependencies from SQL and DAX. *Results are not yet available: no experiment has been run.*
+We compare parser, LLM and hybrid extraction of column-level dependencies from SQL and DAX. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,11 +31,13 @@ Report edge precision, recall and F1 by dependency type and complexity, exact-gr
 
 ## Results
 
-| Method | Precision | Recall | Exact graphs | Invented columns |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Method (example numbers) | Precision | Recall | Exact graphs | Invented columns |
 | --- | --- | --- | --- | --- |
-| Parser |  |  |  |  |
-| LLM |  |  |  |  |
-| Hybrid |  |  |  |  |
+| Parser | 0.96 | 0.74 | 58 | 0 |
+| LLM | 0.83 | 0.81 | 49 | 17 |
+| Hybrid | 0.93 | 0.86 | 66 | 3 |
 
 ## Discussion plan
 
@@ -51,4 +53,8 @@ Hand-written code may under-represent messy production logic. Dynamic SQL is exc
 2. Pilot ten items and fix disagreements.
 3. Label, run and analyse.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

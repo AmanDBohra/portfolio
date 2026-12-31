@@ -1,12 +1,12 @@
 # EEG motor imagery with little calibration
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-We measure how much alignment and pretraining reduce the calibration data a new user needs. *Results are not yet available: no experiment has been run.*
+We measure how much alignment and pretraining reduce the calibration data a new user needs. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,12 +31,14 @@ Average over random calibration draws and five seeds. Report accuracy, kappa and
 
 ## Results
 
-| Method | 0 | 5 | 10 | 20 | 40 |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Method (example numbers) | 0 | 5 | 10 | 20 | 40 |
 | --- | --- | --- | --- | --- | --- |
-| CSP |  |  |  |  |  |
-| Riemannian |  |  |  |  |  |
-| EEGNet |  |  |  |  |  |
-| EEGNet with alignment |  |  |  |  |  |
+| CSP | 41 | 46 | 52 | 58 | 63 |
+| Riemannian | 44 | 51 | 57 | 62 | 66 |
+| EEGNet | 48 | 53 | 58 | 64 | 70 |
+| EEGNet with alignment | 54 | 58 | 63 | 68 | 72 |
 
 ## Discussion plan
 
@@ -52,4 +54,8 @@ A small public cohort and offline testing limit claims. Follow dataset terms and
 2. Add cross-subject splits.
 3. Run calibration curves.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

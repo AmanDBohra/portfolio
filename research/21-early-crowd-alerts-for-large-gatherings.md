@@ -1,12 +1,12 @@
 # Early crowd alerts for large gatherings
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-In simulation, we compare threshold, trend and forecast alerts on warning time, misses and false alarms under imperfect counts. *Results are not yet available: no experiment has been run.*
+In simulation, we compare threshold, trend and forecast alerts on warning time, misses and false alarms under imperfect counts. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,11 +31,13 @@ Report lead time, missed events and false alarms per operating hour across repea
 
 ## Results
 
-| Method | Lead time | Missed | False alarms per hour | With sensor faults |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Method (example numbers) | Lead time | Missed | False alarms per hour | With sensor faults |
 | --- | --- | --- | --- | --- |
-| Threshold |  |  |  |  |
-| Trend |  |  |  |  |
-| Forecast |  |  |  |  |
+| Threshold | 2.1 min | 6 | 0.8 | 1.2 min |
+| Trend | 3.8 min | 4 | 1.4 | 2.5 min |
+| Forecast | 5.6 min | 3 | 1.1 | 3.4 min |
 
 ## Discussion plan
 
@@ -51,4 +53,8 @@ Simulation cannot show real safety. Do not use the system for live crowd decisio
 2. Build and sanity-check the simulator.
 3. Freeze rules and run unseen scenarios.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

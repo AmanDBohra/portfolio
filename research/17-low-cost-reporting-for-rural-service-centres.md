@@ -1,12 +1,12 @@
 # Low-cost reporting for rural service centres
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified. This study involves people: it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of duties under India’s data protection law before any data is collected.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them. The study involves people, so it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of India’s data protection law before any data is collected.
 
 ## Abstract
 
-We propose a pilot of a simple entry form and dashboard, measuring record completeness, effort and continued use. *Results are not yet available: no experiment has been run.*
+We propose a pilot of a simple entry form and dashboard, measuring record completeness, effort and continued use. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,12 +31,14 @@ Plot weekly completeness, delay and entry time, noting outages and seasonal even
 
 ## Results
 
-| Measure | Baseline | Weeks 1–4 | Weeks 5–8 |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Measure (example numbers) | Baseline | Weeks 1–4 | Weeks 5–8 |
 | --- | --- | --- | --- |
-| Complete records |  |  |  |
-| Entry delay |  |  |  |
-| Entry time |  |  |  |
-| Days used per week |  |  |  |
+| Complete records | 64% | 81% | 86% |
+| Entry delay | 3 days | 1 day | 1 day |
+| Entry time | 9 min | 6 min | 5 min |
+| Days used per week | 3.1 | 4.6 | 4.2 |
 
 ## Discussion plan
 
@@ -52,4 +54,8 @@ Attention from researchers may raise use. Participants may stop at any time with
 2. Observe and record the baseline.
 3. Pilot, run and hand over.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

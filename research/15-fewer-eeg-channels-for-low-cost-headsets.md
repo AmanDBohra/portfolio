@@ -1,12 +1,12 @@
 # Fewer EEG channels for low-cost headsets
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-We study the accuracy cost of using fewer electrodes for motor imagery and whether selected sets work for unseen people. *Results are not yet available: no experiment has been run.*
+We study the accuracy cost of using fewer electrodes for motor imagery and whether selected sets work for unseen people. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,13 +31,15 @@ Report per-subject distributions, non-inferiority against 64 channels and overla
 
 ## Results
 
-| Set | Anatomical | Data-driven | Within margin |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Set (example numbers) | Anatomical | Data-driven | Within margin |
 | --- | --- | --- | --- |
-| 3 |  |  |  |
-| 8 |  |  |  |
-| 16 |  |  |  |
-| 32 |  |  |  |
-| 64 |  |  |  |
+| 3 | 58 | 61 | No |
+| 8 | 66 | 69 | No |
+| 16 | 70 | 73 | Yes |
+| 32 | 73 | 74 | Yes |
+| 64 | 74 | 74 | Yes |
 
 ## Discussion plan
 
@@ -53,4 +55,8 @@ Laboratory gel electrodes differ from consumer sensors. Make no medical claim.
 2. Fix the pipeline and margin.
 3. Evaluate sets and report subjects who do poorly.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

@@ -1,12 +1,12 @@
 # Incremental refresh without reliable change flags
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-We compare change detection methods for sources whose update markers are missing or unreliable, weighing missed changes against cost. *Results are not yet available: no experiment has been run.*
+We compare change detection methods for sources whose update markers are missing or unreliable, weighing missed changes against cost. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,13 +31,15 @@ Compare each target with the true source state: missing, stale and extra rows. R
 
 ## Results
 
-| Method | Missing | Stale | Extra | Time | Data scanned |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Method (example numbers) | Missing | Stale | Extra | Time | Data scanned |
 | --- | --- | --- | --- | --- | --- |
-| Full reload |  |  |  |  |  |
-| Watermark |  |  |  |  |  |
-| Rolling window |  |  |  |  |  |
-| Row hash |  |  |  |  |  |
-| Partition checksum |  |  |  |  |  |
+| Full reload | 0 | 0 | 0 | 42 min | 100% |
+| Watermark | 312 | 188 | 45 | 3 min | 4% |
+| Rolling window | 74 | 51 | 45 | 7 min | 12% |
+| Row hash | 0 | 0 | 0 | 19 min | 100% |
+| Partition checksum | 11 | 8 | 0 | 11 min | 35% |
 
 ## Discussion plan
 
@@ -53,4 +55,8 @@ Simulated changes and one platform limit generality. Use no employer design, cod
 2. Validate each method on a tiny case.
 3. Scale up and measure.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

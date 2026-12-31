@@ -1,12 +1,12 @@
 # Asking dashboards questions in Marathi or Hindi
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified. This study involves people: it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of duties under India’s data protection law before any data is collected.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them. The study involves people, so it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of India’s data protection law before any data is collected.
 
 ## Abstract
 
-We measure the accuracy gap between English and Marathi, Hindi and mixed-language analytics questions. *Results are not yet available: no experiment has been run.*
+We measure the accuracy gap between English and Marathi, Hindi and mixed-language analytics questions. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,11 +31,13 @@ Score results by execution. Use a mixed model with information need and writer a
 
 ## Results
 
-| Method | English | Marathi | Hindi | Mixed |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Method (example numbers) | English | Marathi | Hindi | Mixed |
 | --- | --- | --- | --- | --- |
-| Direct |  |  |  |  |
-| Glossary |  |  |  |  |
-| Translate first |  |  |  |  |
+| Direct | 78 | 61 | 64 | 66 |
+| Glossary | 86 | 74 | 76 | 77 |
+| Translate first | 80 | 70 | 73 | 71 |
 
 ## Discussion plan
 
@@ -51,4 +53,8 @@ Few writers cannot represent regional variation. Credit and consent contributors
 2. Collect and verify wording.
 3. Run and label errors.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

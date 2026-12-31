@@ -1,12 +1,12 @@
 # Translating Qlik load scripts to Power Query M with LLMs
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
 
 ## Abstract
 
-BI migration requires rebuilding data preparation as well as measures. We study how faithfully LLMs convert Qlik load scripts into Power Query M, judging each conversion by the tables it produces. We compare single attempts, repeated attempts and repair guided by row differences. *Results are not yet available: no experiment has been run.*
+BI migration requires rebuilding data preparation as well as measures. We study how faithfully LLMs convert Qlik load scripts into Power Query M, judging each conversion by the tables it produces. We compare single attempts, repeated attempts and repair guided by row differences. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -33,14 +33,16 @@ A script passes if column names, types and row multisets match on all held-out i
 
 ## Results
 
-| Construct | One attempt | Restart | Repair |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Construct (example numbers) | One attempt | Restart | Repair |
 | --- | --- | --- | --- |
-| Joins |  |  |  |
-| Concatenation |  |  |  |
-| Mapping loads |  |  |  |
-| Resident aggregation |  |  |  |
-| Row-order functions |  |  |  |
-| Incremental loads |  |  |  |
+| Joins | 68 | 81 | 86 |
+| Concatenation | 57 | 70 | 79 |
+| Mapping loads | 54 | 69 | 74 |
+| Resident aggregation | 49 | 63 | 72 |
+| Row-order functions | 31 | 44 | 52 |
+| Incremental loads | 42 | 58 | 67 |
 
 ## Discussion plan
 
@@ -56,4 +58,8 @@ Author-written scripts may be simpler than real ones. Sampled inputs cannot prov
 2. Build the table comparer and test it on planted errors.
 3. Freeze prompts, then run and label failures.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

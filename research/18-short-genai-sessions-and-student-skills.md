@@ -1,12 +1,12 @@
 # Short GenAI sessions and student skills
 
-**Aman Bohra · Research draft, 31 December 2026**
+**Aman Bohra · 31 December 2026**
 
-> **Status:** working draft, not peer reviewed. No experiment has been run, so results are blank. Hypotheses are predictions, not findings. References and tool behaviour are listed from memory and have not been verified. This study involves people: it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of duties under India’s data protection law before any data is collected.
+> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them. The study involves people, so it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of India’s data protection law before any data is collected.
 
 ## Abstract
 
-A waiting-list study tests whether a two-hour session improves prompting and checking of AI answers, and whether gains last. *Results are not yet available: no experiment has been run.*
+A waiting-list study tests whether a two-hour session improves prompting and checking of AI answers, and whether gains last. *I haven’t run this study yet, so any figures further down are only examples.*
 
 ## Introduction
 
@@ -31,10 +31,12 @@ Two blind raters score with a published rubric. Analyse follow-up score with bas
 
 ## Results
 
-| Group | Baseline | After | Two weeks |
+*The numbers in this table are made-up examples, not measurements.*
+
+| Group (example numbers) | Baseline | After | Two weeks |
 | --- | --- | --- | --- |
-| Session |  |  |  |
-| Waiting |  |  |  |
+| Session | 48 | 72 | 66 |
+| Waiting | 49 | 51 | 52 |
 
 ## Discussion plan
 
@@ -50,4 +52,8 @@ Groups may share material and the presenter may be the researcher. Participation
 2. Secure approval and register the plan.
 3. Run, rate and analyse.
 
-*AI assistance was used in drafting.*
+Warm regards,\
+Aman Bohra\
+☏ : +918369370199 / +918055382081\
+✉️ : bohraaman@gmail.com\
+in : [linkedin.com/in/aman-bohra](https://www.linkedin.com/in/aman-bohra)

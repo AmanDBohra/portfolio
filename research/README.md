@@ -1,8 +1,8 @@
-# Research drafts
+# Studies I would like to run
 
-Research-paper drafts by Aman Bohra, December 2026. These are **study designs, not completed research**: no experiment has been run, result tables are blank, and they are not peer reviewed.
+By Aman Bohra, December 2026. I have planned these but not run them, and they are not peer reviewed. Numbers in result tables are made-up examples.
 
-| # | Draft |
+| # | Study |
 | --- | --- |
 | 1 | [Checking LLM translations from Qlik set analysis to DAX](01-checking-llm-translations-from-qlik-set-analysis-to-dax.md) |
 | 2 | [Translating Qlik load scripts to Power Query M with LLMs](02-translating-qlik-load-scripts-to-power-query-m-with-llms.md) |
