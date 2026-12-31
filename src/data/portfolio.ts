@@ -424,7 +424,7 @@ export const socials: SocialLink[] = [
 export const about = {
   paragraphs: [
     "I'm Aman Bohra — a Senior Analytics & Business Intelligence professional with 9+ years of experience delivering data-driven solutions, business analytics, reporting, and visualization across the complete analytics lifecycle: from business problem and requirements through data, analysis, BI/visualization, insights, and decision support.",
-    "I've evolved from hands-on BI and dashboard development into analytics leadership — owning BI delivery, project/module management, stakeholder management, and Data Science / Advanced Analytics initiatives. Today I lead the International module of an engagement with a major US Property & Casualty (P&C) insurer at LTM, translating complex insurance and international business requirements into analytical and reporting solutions.",
+    "I've evolved from hands-on BI and dashboard development into analytics leadership — owning BI delivery, project/module management, stakeholder management, and Data Science / Advanced Analytics initiatives. Today I lead the International module of an engagement with a major US Property & Casualty (P&C) insurer at LTM (formerly LTIMindtree), translating complex insurance and international business requirements into analytical and reporting solutions.",
     "I partner closely with business stakeholders, data engineers, analysts, and data science teams to convert business challenges into measurable, decision-ready insights. Outside of client delivery I mentor junior analysts, volunteer as an AI mentor supporting rural education, and contribute to innovation workshops and hackathons.",
   ],
   signature:
