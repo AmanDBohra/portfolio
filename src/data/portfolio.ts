@@ -172,7 +172,7 @@ export const site = {
   /** Optional booking link (Calendly/Cal.com). Leave "" to hide the button. */
   calendlyUrl: "",
   /** Short "open to" line shown on the availability banner. */
-  openTo: "Open to Analytics Lead · BI Manager · Analytics Delivery Lead · Data & Analytics roles roles. I also volunteer as a mentor for learners of all ages, from first-timers to experienced practitioners.",
+  openTo: "Open to Analytics Lead · BI Manager · Analytics Delivery Lead · Data & Analytics roles. I also volunteer as a mentor for learners of all ages, from first-timers to experienced practitioners.",
 };
 
 /** Executive snapshot shown directly under the hero. */
