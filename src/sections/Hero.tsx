@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import { site, socials } from "../data/portfolio";
 import { SocialIcons } from "../components/ui/SocialIcons";
 import { AnalyticsEnv } from "../components/ui/AnalyticsEnv";
-import { RotatingWord } from "../components/ui/RotatingWord";
 
 export function Hero() {
   return (
@@ -34,9 +33,9 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.05 }}
             className="mt-5 max-w-[15ch] text-[2.6rem] font-extrabold leading-[1.05] tracking-[-0.02em] text-slate-900 sm:text-6xl lg:text-[4.25rem] dark:text-white"
           >
-            I Make Enterprise Analytics{" "}
+            Analytics &amp; BI{" "}
             <span className="animate-gradient bg-gradient-to-r from-brand-500 via-brand-400 to-teal-400 bg-[length:200%_auto] bg-clip-text text-transparent">
-              Useful.
+              Lead
             </span>
           </motion.h1>
 
@@ -46,18 +45,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.12 }}
             className="mt-4 text-lg font-semibold text-slate-700 dark:text-slate-200"
           >
-            Focused on{" "}
-            <RotatingWord
-              words={[
-                "Business Intelligence",
-                "Analytics Delivery",
-                "Data Engineering",
-                "Data Science & AI",
-                "Cross-Industry Analytics",
-                "Teaching & Mentoring",
-              ]}
-              className="text-brand-400"
-            />
+            Power BI · Qlik · Databricks · 9+ years
           </motion.p>
 
           <motion.p
@@ -69,15 +57,6 @@ export function Hero() {
             {site.heroSupport}
           </motion.p>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.15 }}
-            className="mt-3 max-w-xl text-sm leading-relaxed text-brand-300"
-          >
-            {site.heroSupport2}
-          </motion.p>
-
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -87,8 +66,8 @@ export function Hero() {
             <a href="#contact" className="btn-primary">
               Get in Touch <ArrowRight className="h-4 w-4" />
             </a>
-            <a href="#experience" className="btn-secondary">
-              Explore My Experience
+            <a href="#projects" className="btn-secondary">
+              See My Work
             </a>
             <a href={site.resumeUrl} download className="btn-secondary">
               <Download className="h-4 w-4" /> Resume

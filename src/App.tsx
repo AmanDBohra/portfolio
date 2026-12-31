@@ -3,22 +3,11 @@ import { Footer } from "./components/Footer";
 import { BackToTop } from "./components/BackToTop";
 import { ScrollProgress } from "./components/ScrollProgress";
 import { Hero } from "./sections/Hero";
-import { Snapshot } from "./sections/Snapshot";
 import { Impact } from "./sections/Impact";
-import { About } from "./sections/About";
-import { CareerJourney } from "./sections/CareerJourney";
-import { CurrentEngagement } from "./sections/CurrentEngagement";
 import { Experience } from "./sections/Experience";
 import { Education } from "./sections/Education";
-import { Capabilities } from "./sections/Capabilities";
-import { Skills } from "./sections/Skills";
-import { DataScience } from "./sections/DataScience";
-import { Philosophy } from "./sections/Philosophy";
-import { ExplainedSimply } from "./sections/ExplainedSimply";
-import { IndustryKPIs } from "./sections/IndustryKPIs";
 import { Projects } from "./sections/Projects";
 import { Testimonials } from "./sections/Testimonials";
-import { Writing } from "./sections/Writing";
 import { Article } from "./sections/Article";
 import { lazy, Suspense } from "react";
 
@@ -26,10 +15,7 @@ import { lazy, Suspense } from "react";
 const StudyHub = lazy(() =>
   import("./sections/StudyHub").then((m) => ({ default: m.StudyHub }))
 );
-import { Honors } from "./sections/Honors";
 import { Certifications } from "./sections/Certifications";
-import { FAQ } from "./sections/FAQ";
-import { Resume } from "./sections/Resume";
 import { Contact } from "./sections/Contact";
 import { useTheme } from "./hooks/useTheme";
 import { useEffect, useState } from "react";
@@ -88,26 +74,12 @@ export default function App() {
 
       <main id="main">
         <Hero />
-        <Snapshot />
         <Impact />
-        <About />
-        <CareerJourney />
-        <CurrentEngagement />
-        <Experience />
-        <Education />
-        <Capabilities />
-        <Philosophy />
-        <Skills />
-        <DataScience />
-        <ExplainedSimply />
-        <IndustryKPIs />
         <Projects />
         <Testimonials />
-        <Writing />
-        <Honors />
+        <Experience />
+        <Education />
         <Certifications />
-        <FAQ />
-        <Resume />
         <Contact />
       </main>
 

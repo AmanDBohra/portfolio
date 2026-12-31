@@ -5,19 +5,28 @@ import { Reveal } from "../components/ui/Reveal";
 import { Spotlight } from "../components/ui/Spotlight";
 import { Thumb } from "../components/ui/Thumb";
 
+const HOME_PROJECTS = [
+  "International Insurance Analytics",
+  "From 36 Hours to 2",
+  "Connector-less SAP-to-BI",
+  "Distributor Performance",
+];
+
 export function Projects() {
+  const shown = HOME_PROJECTS.map((n) => projects.find((p) => p.name.includes(n))).filter(
+    (p): p is (typeof projects)[number] => Boolean(p),
+  );
   return (
     <section id="projects" className="section">
       <div className="container-x">
         <SectionHeading
-          index="04"
           eyebrow="Selected Work"
           title="Work that mattered"
           description="Enterprise analytics engagements framed as problem → approach → outcome — client identities are anonymized per standard practice, but the approach, scope, and outcomes are described in full."
         />
 
         <div className="grid gap-8 md:grid-cols-2">
-          {projects.map((project, i) => (
+          {shown.map((project, i) => (
             <Reveal key={project.name} delay={(i % 2) * 0.08}>
               <Spotlight className="h-full">
               <article className="card group flex h-full flex-col overflow-hidden p-0">
@@ -56,7 +65,7 @@ export function Projects() {
                   </p>
 
                   <ul className="mt-4 space-y-1.5">
-                    {project.features.map((feature) => (
+                    {project.features.slice(0, 3).map((feature) => (
                       <li
                         key={feature}
                         className="flex items-start gap-2 text-sm text-slate-600 dark:text-slate-400"

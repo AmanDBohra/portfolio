@@ -14,7 +14,7 @@ export function Testimonials() {
         />
 
         <Stagger className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3" gap={0.04} as="div">
-          {testimonials.map((t) => (
+          {testimonials.slice(0, 3).map((t) => (
             <StaggerItem key={t.name} as="div" className="h-full">
               <figure className="card flex h-full flex-col">
                 <Quote className="h-8 w-8 text-brand-400" />

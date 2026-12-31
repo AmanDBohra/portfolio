@@ -1501,11 +1501,9 @@ export const faqs: { q: string; a: string }[] = [
 /* -------------------------------------------------------------------------- */
 
 export const navLinks = [
-  { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
-  { id: "industries", label: "Industries" },
   { id: "projects", label: "Work" },
-  { id: "learn", label: "Explained" },
-  { id: "writing", label: "Writing" },
+  { id: "testimonials", label: "Recommendations" },
+  { id: "experience", label: "Experience" },
+  { id: "certifications", label: "Certifications" },
   { id: "contact", label: "Contact" },
 ];

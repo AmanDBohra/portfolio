@@ -71,7 +71,6 @@ export function Contact() {
     <section id="contact" className="section bg-slate-50/70 dark:bg-white/[0.02]">
       <div className="container-x">
         <SectionHeading
-          index="05"
           eyebrow="Contact"
           title="Let's turn data into decisions"
           description="Open to conversations about analytics leadership, BI delivery, applied AI, and volunteer mentoring/teaching learners of any age or tech background — plus data & analytics roles, in insurance and beyond."
