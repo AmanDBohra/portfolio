@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them. The study involves people, so it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of India’s data protection law before any data is collected.
-
 ## Abstract
 
-A waiting-list study tests whether a two-hour session improves prompting and checking of AI answers, and whether gains last. *I haven’t run this study yet, so any figures further down are only examples.*
+A waiting-list study will test whether a two-hour session improves prompting and checking of AI answers, and whether gains last.
 
 ## Introduction
 
@@ -29,14 +27,9 @@ Recruit adult students. Assign individuals or whole classes by lottery to attend
 
 Two blind raters score with a published rubric. Analyse follow-up score with baseline as a covariate and class as a random effect. Report dropout and an intention-to-treat result.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Group (example numbers) | Baseline | After | Two weeks |
-| --- | --- | --- | --- |
-| Session | 48 | 72 | 66 |
-| Waiting | 49 | 51 | 52 |
+Task scores before the session, after it and two weeks later, for the session and waiting groups.
 
 ## Discussion plan
 

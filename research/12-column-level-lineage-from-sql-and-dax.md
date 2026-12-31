@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We compare parser, LLM and hybrid extraction of column-level dependencies from SQL and DAX. *I haven’t run this study yet, so any figures further down are only examples.*
+We will compare parser, LLM and hybrid extraction of column-level dependencies from SQL and DAX.
 
 ## Introduction
 
@@ -29,15 +27,9 @@ Write 60 SQL queries and 40 DAX measures over one schema, graded by complexity. 
 
 Report edge precision, recall and F1 by dependency type and complexity, exact-graph match and items flagged for review.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Method (example numbers) | Precision | Recall | Exact graphs | Invented columns |
-| --- | --- | --- | --- | --- |
-| Parser | 0.96 | 0.74 | 58 | 0 |
-| LLM | 0.83 | 0.81 | 49 | 17 |
-| Hybrid | 0.93 | 0.86 | 66 | 3 |
+Precision, recall, exact graph matches and invented columns for the parser, the LLM and the hybrid.
 
 ## Discussion plan
 

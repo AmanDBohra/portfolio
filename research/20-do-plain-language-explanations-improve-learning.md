@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them. The study involves people, so it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of India’s data protection law before any data is collected.
-
 ## Abstract
 
-A randomised study compares plain and textbook-style explanations on immediate and delayed understanding. *I haven’t run this study yet, so any figures further down are only examples.*
+A randomised study will compare plain and textbook-style explanations on immediate and delayed understanding.
 
 ## Introduction
 
@@ -29,14 +27,9 @@ Write two versions of four topics with identical facts, examples and length as f
 
 Fix the sample size from a smallest effect worth acting on. Use a mixed model with participant and topic effects. Report reading time, perceived effort and dropout.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Version (example numbers) | Immediate | One week | Transfer | Reading time |
-| --- | --- | --- | --- | --- |
-| Plain | 74 | 61 | 55 | 3.2 min |
-| Textbook | 68 | 59 | 54 | 4.1 min |
+Immediate, one-week and transfer scores, and reading time, for the plain and textbook versions.
 
 ## Discussion plan
 

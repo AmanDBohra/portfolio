@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We compare pattern, entity-model, LLM and hybrid detectors on synthetic English, Hindi, Marathi and mixed-language records. *I haven’t run this study yet, so any figures further down are only examples.*
+We will compare pattern, entity-model, LLM and hybrid detectors on synthetic English, Hindi, Marathi and mixed-language records.
 
 ## Introduction
 
@@ -29,16 +27,9 @@ Generate 5,000 records with exact span labels. ID-like strings must copy the for
 
 Score exact and overlapping spans by type and language. Report recall first for high-risk types. Measure throughput on fixed hardware. Run any hosted model on synthetic text only.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Detector (example numbers) | English | Hindi | Marathi | Mixed | Records per second |
-| --- | --- | --- | --- | --- | --- |
-| Patterns | 0.72 | 0.55 | 0.53 | 0.48 | 5200 |
-| Entity model | 0.81 | 0.70 | 0.68 | 0.59 | 310 |
-| LLM | 0.88 | 0.80 | 0.77 | 0.71 | 12 |
-| Hybrid | 0.92 | 0.85 | 0.83 | 0.78 | 45 |
+Accuracy in English, Hindi, Marathi and mixed text, and records per second, for pattern, entity-model, LLM and hybrid detectors.
 
 ## Discussion plan
 

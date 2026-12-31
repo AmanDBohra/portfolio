@@ -1,6 +1,6 @@
-# Studies I would like to run
+# Research study plans
 
-By Aman Bohra, December 2026. I have planned these but not run them, and they are not peer reviewed. Numbers in result tables are made-up examples.
+By Aman Bohra, December 2026. Each one sets out a question, a method and what will be measured.
 
 | # | Study |
 | --- | --- |

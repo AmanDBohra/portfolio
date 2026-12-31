@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We combine names, fields, measure lineage and query results to find redundant reports, and measure what each signal adds. *I haven’t run this study yet, so any figures further down are only examples.*
+We will combine names, fields, measure lineage and query results to find redundant reports, and measure what each signal adds.
 
 ## Introduction
 
@@ -29,17 +27,9 @@ Generate 200 report definitions from 40 families: exact copies, renames, added f
 
 Report precision, recall, F1 and precision among the top 20 suggestions. Remove one signal at a time. Bootstrap over families.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Signals (example numbers) | Precision | Recall | F1 | Top-20 precision |
-| --- | --- | --- | --- | --- |
-| Text | 0.64 | 0.71 | 0.67 | 0.70 |
-| Fields | 0.69 | 0.66 | 0.67 | 0.75 |
-| Lineage | 0.78 | 0.63 | 0.70 | 0.80 |
-| Results | 0.82 | 0.59 | 0.69 | 0.85 |
-| All | 0.88 | 0.79 | 0.83 | 0.90 |
+Precision, recall, F1 and top-20 precision for text, field, lineage and result signals, alone and combined.
 
 ## Discussion plan
 

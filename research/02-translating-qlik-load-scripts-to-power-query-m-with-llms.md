@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-BI migration requires rebuilding data preparation as well as measures. We study how faithfully LLMs convert Qlik load scripts into Power Query M, judging each conversion by the tables it produces. We compare single attempts, repeated attempts and repair guided by row differences. *I haven’t run this study yet, so any figures further down are only examples.*
+BI migration requires rebuilding data preparation as well as measures. We will study how faithfully LLMs convert Qlik load scripts into Power Query M, judging each conversion by the tables it produces. We will compare single attempts, repeated attempts and repair guided by row differences.
 
 ## Introduction
 
@@ -31,18 +29,9 @@ Export Qlik outputs as the reference. Give each model the script and input schem
 
 A script passes if column names, types and row multisets match on all held-out inputs. Compare row order only when the script defines it. Report pass rates by group with 95% intervals, and compare B and C with McNemar’s exact test.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Construct (example numbers) | One attempt | Restart | Repair |
-| --- | --- | --- | --- |
-| Joins | 68 | 81 | 86 |
-| Concatenation | 57 | 70 | 79 |
-| Mapping loads | 54 | 69 | 74 |
-| Resident aggregation | 49 | 63 | 72 |
-| Row-order functions | 31 | 44 | 52 |
-| Incremental loads | 42 | 58 | 67 |
+Whether each converted script produces the same column names, types and rows, for joins, concatenation, mapping loads, resident aggregation, row-order functions and incremental loads, with one attempt, restarts and repair.
 
 ## Discussion plan
 

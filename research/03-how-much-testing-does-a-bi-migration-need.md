@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-Migration sign-off often rests on a few matching totals. We inject known faults into measures and compare how reliably different filter-state sampling strategies reveal them. *I haven’t run this study yet, so any figures further down are only examples.*
+Migration sign-off often rests on a few matching totals. We will inject known faults into measures and compare how reliably different filter-state sampling strategies reveal them.
 
 ## Introduction
 
@@ -31,16 +29,9 @@ Compare four strategies at budgets of 5, 10, 20 and 50 states: totals only, unif
 
 The outcome is whether a variant is detected. Repeat random strategies over 30 seeds. Plot detection against budget, report intervals by resampling measures, and record query time.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Strategy (example numbers) | 5 | 10 | 20 | 50 |
-| --- | --- | --- | --- | --- |
-| Totals only | 34 | 34 | 34 | 34 |
-| Random | 48 | 61 | 70 | 82 |
-| Pairwise | 57 | 70 | 79 | 90 |
-| Targeted | 66 | 79 | 87 | 95 |
+The share of injected faults detected by totals-only, random, pairwise and boundary-targeted checks at 5, 10, 20 and 50 filter states.
 
 ## Discussion plan
 

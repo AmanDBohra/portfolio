@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I haven’t tested the example DAX.
-
 ## Abstract
 
-Moving reports from Qlik to Power BI requires rewriting set analysis expressions as DAX measures. A translation can run without error and still return wrong numbers. We propose a method that runs both versions under many filter selections and groupings and compares the results. Using a synthetic sales model and 100 expressions, we will compare rule-based conversion, single-attempt LLM translation, repeated attempts and error-guided repair. *I haven’t run this study yet, so any figures further down are only examples.*
+Moving reports from Qlik to Power BI requires rewriting set analysis expressions as DAX measures. A translation can run without error and still return wrong numbers. We propose a method that runs both versions under many filter selections and groupings and compares the results. Using a synthetic sales model and 100 expressions, we will compare rule-based conversion, single-attempt LLM translation, repeated attempts and error-guided repair.
 
 **Keywords:** code translation, large language models, DAX, Qlik set analysis, semantic equivalence, BI migration
 
@@ -94,7 +92,7 @@ The data is a generated star schema: one sales table of 100,000 rows with date, 
 | C4 | Search strings and dollar-sign expansion | 20 |
 | C5 | `P()` and `E()` | 15 |
 | C6 | `Aggr()` combined with set analysis | 15 |
-| **Total** | All six | **100** |
+| **Total** |  | **100** |
 
 20 further expressions are used to write the rules and prompts, and are excluded from scoring.
 
@@ -113,48 +111,15 @@ Use at least one commercial and one open-weight model. Record exact model names,
 - **Missed errors:** wrong measures that pass the ungrouped, no-selection check.
 - **Comparison of C and D:** an exact McNemar test on paired pass or fail, taking the majority of three runs, with 95% confidence intervals for the difference.
 
-## 5. Results
+## 5. What I will measure
 
-I haven’t run these yet.
-
-**Table 1. Held-out pass rate (%)**
-
-*The numbers in this table are made-up examples, not measurements.*
-
-| Category (example numbers) | A: Rules | B: Single | C: Restart | D: Repair |
-| --- | --- | --- | --- | --- |
-| C1 | 73 | 61 | 77 | 89 |
-| C2 | 64 | 54 | 70 | 83 |
-| C3 | 52 | 41 | 58 | 72 |
-| C4 | 46 | 39 | 55 | 68 |
-| C5 | 34 | 27 | 41 | 56 |
-| C6 | 28 | 22 | 36 | 49 |
-| All | 51 | 42 | 57 | 71 |
-
-**Table 2. Effort**
-
-*The numbers in this table are made-up examples, not measurements.*
-
-| Measure (example numbers) | B: Single | C: Restart | D: Repair |
-| --- | --- | --- | --- |
-| Mean attempts | 1.0 | 2.3 | 2.0 |
-| Tokens per passing expression | 1,450 | 2,600 | 2,900 |
-
-**Table 3. Errors**
-
-*The numbers in this table are made-up examples, not measurements.*
-
-| Error type (example numbers) | Count | Missed by total-only check | Example |
-| --- | --- | --- | --- |
-| Grouping removed | 9 | 6 | Grouping lost with REMOVEFILTERS |
-| Selection kept or overridden wrongly | 11 | 4 | Year selection overrides modifier |
-| Set operator wrong | 8 | 3 | Exclusion read as intersection |
-| Blank or null handling | 5 | 2 | Blank shown as zero |
-| Syntax or runtime error | 4 | 0 | Unknown column name |
+- **Table 1:** held-out pass rate for each category (C1 to C6) and overall, for conditions A to D.
+- **Table 2:** mean attempts and tokens per passing expression for conditions B, C and D.
+- **Table 3:** error types (grouping removed, selection handling, set operators, blank handling, syntax or runtime errors), how often each occurs and how many a total-only check misses.
 
 ## 6. Discussion
 
-To be written once there are results. It will address three points:
+The discussion will address three points:
 
 - Which constructs can be converted automatically, and which need human review.
 - Whether repair is worth its cost compared with restarting.
@@ -170,11 +135,11 @@ To be written once there are results. It will address three points:
 
 ## 8. Ethics and disclosure
 
-The study uses no employer or client data, code or project details.
+The study will use no employer or client data, code or project details.
 
 ## 9. Conclusion
 
-This study tests whether LLM translations of Qlik set analysis return the same numbers, not merely plausible DAX.
+This study will test whether LLM translations of Qlik set analysis return the same numbers, not merely plausible DAX.
 
 ## References
 

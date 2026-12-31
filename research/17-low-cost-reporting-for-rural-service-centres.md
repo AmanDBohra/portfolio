@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them. The study involves people, so it needs ethics review where required, informed consent, verifiable guardian consent for minors and a check of India’s data protection law before any data is collected.
-
 ## Abstract
 
-We propose a pilot of a simple entry form and dashboard, measuring record completeness, effort and continued use. *I haven’t run this study yet, so any figures further down are only examples.*
+We propose a pilot of a simple entry form and dashboard, measuring record completeness, effort and continued use.
 
 ## Introduction
 
@@ -29,16 +27,9 @@ Recruit one or two willing centres through a partner. Record four weeks of curre
 
 Plot weekly completeness, delay and entry time, noting outages and seasonal events. Code interview themes with two readers. Make no causal claim without a comparison site.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Measure (example numbers) | Baseline | Weeks 1–4 | Weeks 5–8 |
-| --- | --- | --- | --- |
-| Complete records | 64% | 81% | 86% |
-| Entry delay | 3 days | 1 day | 1 day |
-| Entry time | 9 min | 6 min | 5 min |
-| Days used per week | 3.1 | 4.6 | 4.2 |
+Record completeness, entry delay, entry time and days used per week, at baseline and during the two four-week periods.
 
 ## Discussion plan
 

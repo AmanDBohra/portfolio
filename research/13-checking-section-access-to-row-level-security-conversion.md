@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We test converted access rules by comparing the exact rows visible to each synthetic user in both tools. *I haven’t run this study yet, so any figures further down are only examples.*
+We will test converted access rules by comparing the exact rows visible to each synthetic user in both tools.
 
 ## Introduction
 
@@ -29,15 +27,9 @@ Build 40 designs: single and multiple values, wildcards, unlisted values, blanks
 
 A design fails on any leaked or wrongly hidden row. Report the two separately by pattern, with exact intervals.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Method (example numbers) | Leaking designs | Over-restricting designs | Fully correct |
-| --- | --- | --- | --- |
-| Hand | 5 | 4 | 31 |
-| Template | 3 | 6 | 31 |
-| LLM | 7 | 5 | 28 |
+How many designs leak rows, over-restrict or are fully correct under hand, template and LLM conversion.
 
 ## Discussion plan
 

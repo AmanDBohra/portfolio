@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We isolate the contribution of column descriptions, sample values and join hints to LLM-generated SQL accuracy. *I haven’t run this study yet, so any figures further down are only examples.*
+We will isolate the contribution of column descriptions, sample values and join hints to LLM-generated SQL accuracy.
 
 ## Introduction
 
@@ -29,20 +27,9 @@ Use the BIRD development set. Keep its external evidence out of the main conditi
 
 Primary outcome is execution accuracy. Fit a mixed logistic model with the three factors, difficulty and database. Manually inspect 100 failures, including suspected benchmark label errors.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Descriptions (example numbers) | Values | Join hints | Accuracy | Tokens |
-| --- | --- | --- | --- | --- |
-| No | No | No | 48% | 1,900 |
-| Yes | No | No | 55% | 2,600 |
-| No | Yes | No | 57% | 2,400 |
-| No | No | Yes | 52% | 2,100 |
-| Yes | Yes | No | 63% | 3,100 |
-| Yes | No | Yes | 59% | 2,800 |
-| No | Yes | Yes | 61% | 2,600 |
-| Yes | Yes | Yes | 66% | 3,300 |
+Execution accuracy and token use for all eight combinations of column descriptions, sample values and join hints.
 
 ## Discussion plan
 

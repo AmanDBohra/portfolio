@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We isolate how common splitting and preprocessing mistakes inflate EEG decoding accuracy. *I haven’t run this study yet, so any figures further down are only examples.*
+We will isolate how common splitting and preprocessing mistakes inflate EEG decoding accuracy.
 
 ## Introduction
 
@@ -29,16 +27,9 @@ Use the datasets from studies 13 and 14. Define correct session-wise and subject
 
 The outcome is leaky minus correct accuracy for each subject. Report paired differences, intervals and changes in model ranking.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Fault (example numbers) | Classical | Neural | Ranking changed |
-| --- | --- | --- | --- |
-| Overlapping windows | +14 | +21 | Yes |
-| Global normalisation | +6 | +9 | No |
-| Early selection | +4 | +7 | No |
-| Test-set tuning | +8 | +12 | Yes |
+How much overlapping windows, global normalisation, early feature selection and test-set tuning inflate accuracy, and whether model rankings change.
 
 ## Discussion plan
 

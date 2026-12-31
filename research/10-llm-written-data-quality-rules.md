@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We compare LLM-written validation rules with profiling-based and hand-written rules on unseen, injected defects. *I haven’t run this study yet, so any figures further down are only examples.*
+We will compare LLM-written validation rules with profiling-based and hand-written rules on unseen, injected defects.
 
 ## Introduction
 
@@ -29,16 +27,9 @@ Select six public tables with documented fields. Split into clean reference and 
 
 Report row-level precision, recall and F1 per defect type, rules rejected by the clean data and minutes of human review. Repeat injection with ten seeds.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Source (example numbers) | Missing | Range | Duplicate | Format | Cross-column | Precision |
-| --- | --- | --- | --- | --- | --- | --- |
-| Profiling | 0.91 | 0.62 | 0.88 | 0.90 | 0.05 | 0.86 |
-| Hand-written | 0.84 | 0.79 | 0.81 | 0.83 | 0.62 | 0.90 |
-| LLM | 0.86 | 0.82 | 0.80 | 0.85 | 0.71 | 0.78 |
-| LLM with descriptions | 0.89 | 0.85 | 0.84 | 0.88 | 0.79 | 0.82 |
+Recall for missing, range, duplicate, format and cross-column defects, and overall precision, for profiling, hand-written and LLM rules.
 
 ## Discussion plan
 

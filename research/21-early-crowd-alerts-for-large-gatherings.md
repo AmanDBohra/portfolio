@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-In simulation, we compare threshold, trend and forecast alerts on warning time, misses and false alarms under imperfect counts. *I haven’t run this study yet, so any figures further down are only examples.*
+In simulation, we will compare threshold, trend and forecast alerts on warning time, misses and false alarms under imperfect counts.
 
 ## Introduction
 
@@ -29,15 +27,9 @@ Model connected zones with capacities and flows. Create routine, peak, surge, bl
 
 Report lead time, missed events and false alarms per operating hour across repeated runs, with worst cases as well as averages.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Method (example numbers) | Lead time | Missed | False alarms per hour | With sensor faults |
-| --- | --- | --- | --- | --- |
-| Threshold | 2.1 min | 6 | 0.8 | 1.2 min |
-| Trend | 3.8 min | 4 | 1.4 | 2.5 min |
-| Forecast | 5.6 min | 3 | 1.1 | 3.4 min |
+Warning time, missed events and false alarms per hour for threshold, trend and forecast alerts, including runs with sensor faults.
 
 ## Discussion plan
 

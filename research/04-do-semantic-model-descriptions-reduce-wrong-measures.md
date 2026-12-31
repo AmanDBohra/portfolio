@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We test whether business descriptions help an LLM write correct DAX, or ask a needed question, when requests use ambiguous terms. *I haven’t run this study yet, so any figures further down are only examples.*
+We will test whether business descriptions help an LLM write correct DAX, or ask a needed question, when requests use ambiguous terms.
 
 ## Introduction
 
@@ -29,16 +27,9 @@ Build one retail model and 80 requests: 50 clear and 30 ambiguous. For each ambi
 
 Score clear requests by results on several filter states. Two raters label responses to ambiguous ones as asked well, guessed with stated assumption, or guessed silently. Report Cohen’s kappa and use a mixed model with request as a random effect.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Condition (example numbers) | Correct | Asked well | Stated guess | Silent guess |
-| --- | --- | --- | --- | --- |
-| Names only | 61 | 18 | 9 | 12 |
-| Brief | 69 | 27 | 14 | 10 |
-| Full | 78 | 41 | 19 | 7 |
-| Ask instruction | 72 | 49 | 22 | 11 |
+The share of correct measures, well-asked clarifications, stated guesses and silent guesses under each of the four description conditions.
 
 ## Discussion plan
 

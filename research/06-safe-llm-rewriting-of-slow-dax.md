@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We evaluate whether LLMs can speed up DAX while keeping results identical, using an equivalence gate and controlled timing. *I haven’t run this study yet, so any figures further down are only examples.*
+We will evaluate whether LLMs can speed up DAX while keeping results identical, using an equivalence gate and controlled timing.
 
 ## Introduction
 
@@ -29,15 +27,9 @@ Write 50 slow measures across five patterns at 1, 10 and 50 million rows, reduci
 
 Define faster as a median gain of at least 20% outside run-to-run noise. Report equivalence, median speed ratio and regressions by pattern and size.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Method (example numbers) | Equivalent | Faster and equivalent | Slower | Median ratio |
-| --- | --- | --- | --- | --- |
-| Rules | 41 | 22 | 3 | 0.88 |
-| LLM | 36 | 24 | 7 | 0.79 |
-| LLM with timings | 39 | 29 | 5 | 0.68 |
+For the rule-based rewriter, the LLM and the LLM with timings: how many rewrites are equivalent, faster or slower, and the median speed ratio.
 
 ## Discussion plan
 

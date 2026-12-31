@@ -2,11 +2,9 @@
 
 **Aman Bohra · 31 December 2026**
 
-> **Before you read:** This is a study I have planned but not run yet, and it hasn’t been peer reviewed. The numbers in any results table are made up to show how I would present them, so please don’t quote them. I listed the related work and tool behaviour from memory and still need to check them.
-
 ## Abstract
 
-We measure how much alignment and pretraining reduce the calibration data a new user needs. *I haven’t run this study yet, so any figures further down are only examples.*
+We will measure how much alignment and pretraining reduce the calibration data a new user needs.
 
 ## Introduction
 
@@ -29,16 +27,9 @@ Use BCI Competition IV 2a: nine subjects, 22 EEG channels, four classes, two ses
 
 Average over random calibration draws and five seeds. Report accuracy, kappa and calibration curves per subject. Use paired Wilcoxon tests with Holm correction and show effect sizes, given only nine subjects.
 
-## Results
+## What I will measure
 
-*The numbers in this table are made-up examples, not measurements.*
-
-| Method (example numbers) | 0 | 5 | 10 | 20 | 40 |
-| --- | --- | --- | --- | --- | --- |
-| CSP | 41 | 46 | 52 | 58 | 63 |
-| Riemannian | 44 | 51 | 57 | 62 | 66 |
-| EEGNet | 48 | 53 | 58 | 64 | 70 |
-| EEGNet with alignment | 54 | 58 | 63 | 68 | 72 |
+Accuracy and kappa with 0, 5, 10, 20 and 40 calibration trials per class for CSP, Riemannian and EEGNet models, with and without alignment.
 
 ## Discussion plan
 
